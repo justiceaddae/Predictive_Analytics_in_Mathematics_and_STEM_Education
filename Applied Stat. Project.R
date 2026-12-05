@@ -1,5 +1,5 @@
 # =============================================================================
-# Applied Statistical Modeling and Predictive Analytics in Mathematics Education
+# Applied Statistical Modeling and Predictive Analytics in Mathematics and STEM Education
 #
 # Dataset: UCI Student Performance (Mathematics course)
 #          Cortez, P. & Silva, A. (2008), UCI Machine Learning Repository
